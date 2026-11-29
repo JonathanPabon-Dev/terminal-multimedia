@@ -100,5 +100,9 @@ final. No hay automatización de `curses`: la interacción se verifica manualmen
 6. Propagación del estado de carpeta a sus canciones y canciones sueltas de la raíz.
 7. Canciones sueltas como filas simples, sin grupo.
 
+## Licencia
+
+MIT — ver `LICENSE`.
+
 El detalle de requerimientos, tareas y decisiones vive en
 `odd/tasks/folder-file-selection.md`.
