@@ -16,6 +16,7 @@ S8. "has que el arbol de canciones se despligue desde la carpeta en la misma mod
 S9. "cuando marque o desmarque todos, debe aplicar a sus hijos(canciones), es decir, no puede quedar la carpeta desmarcada pero sus canciones marcadas."
 S10. "adicionalmente, en la carpeta raiz hay canciones sueltas que no estan apareciendo en el selector y deberian aparecer tambien"
 S11. "las cnaciones sueltas no las metas en un grupo, dejalas sueltas simplemente. es claro que las carpetas son las que tienen la flecha."
+S12. "documenta el desarrollo e inicia un repo en git"
 
 ## Tasks
 
@@ -24,6 +25,7 @@ T2 — S2-S4, S6-S8 — inline tree selector, folder-picker integration, and mat
 
 T3 — S9-S10 — inline group propagation and loose root songs — done; commit: unavailable because the project baseline is untracked.
 T4 — S11 — loose songs as flat rows without a group — done; commit: unavailable because the project baseline is untracked.
+T5 — S12 — development documentation and initial repository — done; commit: 19c59cc.
 
 ## Log
 
@@ -42,3 +44,5 @@ L12 — "cuando marque o desmarque todos, debe aplicar a sus hijos(canciones), e
 L13 — S9-S10 verified: 12 unit tests passed and Python compiled successfully. The obsolete `mark_folder_files` helper and its superseded test were removed. Native review remains unassessable because all project files are untracked.
 L14 — "las cnaciones sueltas no las metas en un grupo, dejalas sueltas simplemente. es claro que las carpetas son las que tienen la flecha."
 L15 — S11 verified: 12 unit tests passed and Python compiled successfully; no loose-group row remains. Native review remains unassessable because all project files are untracked.
+L16 — "documenta el desarrollo e inicia un repo en git"
+L17 — S12 verified: `README.md` and `.gitignore` added; 12 unit tests passed; initial commit 19c59cc created on `master` with the player, tests, and documentation; working tree clean. Native review was not run: the candidate is the full initial import and the next inspect transition requires a committed base range that does not exist for a first commit.
